@@ -20,6 +20,10 @@ public class FishScript : MonoBehaviour
     public void SpendFish(int Spend)
     {
         FishCount -= Spend;
+        if (FishCount < 0)
+        {
+            FishCount = 0;
+        }
         UpdateUI();
     }
     public void GetFish(int Get)
