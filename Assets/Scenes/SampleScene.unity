@@ -397,7 +397,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: 0, w: 0.07623291}
+  m_margin: {x: 44.274292, y: 39.617798, z: 0, w: 0.07623291}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -4525,7 +4525,7 @@ MonoBehaviour:
   WaveCount: {fileID: 1524385074}
   WaveTimerImage: {fileID: 950744061}
   TimerSet: 100
-  StartWaveCount: 6
+  StartWaveCount: 1
   events: {fileID: 1139737180}
   WaveStart: 0
 --- !u!1 &1351940815
